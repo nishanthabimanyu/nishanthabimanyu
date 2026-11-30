@@ -18,8 +18,6 @@ I am a **Computer Science Engineer** and **Multiplatform Developer** based in Ni
 
 I Interned as a **Backend Developer** at **[Springer Capital](https://springercapital.com/)** , where I architect  APIs and manage cloud deployments.
 
-> **"Building robust systems that scale."**
-
 ---
 
 ## ✍️ Latest Medium Articles
