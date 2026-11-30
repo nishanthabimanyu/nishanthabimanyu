@@ -16,7 +16,7 @@
 
 I am a **Computer Science Engineer** and **Multiplatform Developer** based in Niligiris, India. My focus is on bridging the gap between development and operations through **Containerization (Docker/Podman)** and **Infrastructure Automation**.
 
-I currently work as a **Backend Developer Intern** at **[Springer Capital](https://springercapital.com/)** , where I architect scalable APIs and manage cloud deployments.
+I Interned as a **Backend Developer** at **[Springer Capital](https://springercapital.com/)** , where I architect  APIs and manage cloud deployments.
 
 > **"Building robust systems that scale."**
 
@@ -124,7 +124,6 @@ While my public GitHub profile showcases my academic and personal projects, a si
 
 | Project | Description | Type |
 | :--- | :--- | :--- |
-| **[freeCodeCamp-Microservices](https://github.com/nishanthabimanyu/freeCodeCamp-Microservices)** | A monorepo containing 5 distinct microservices (File Transfer, URL Shortener, etc.) built with Node.js/Express. | **Microservices** |
 | **[VisuSTEM](https://github.com/nishanthabimanyu/VisuSTEM)** | An interactive EdTech platform utilizing **Allan Paivio's Dual Coding Theory** to enhance STEM learning via AI and visualization. | **Full Stack** |
 | **[Surya-Siddhanta](https://github.com/nishanthabimanyu/Surya-Siddhanta)** | Computational archaeology project recovering ancient Indian mathematics through OCR and data analysis. | **Research** |
 
